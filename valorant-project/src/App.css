@@ -1,0 +1,160 @@
+/* Google Font */
+
+@import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Rajdhani", sans-serif;
+  background: #0f0f10;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+
+nav {
+  backdrop-filter: blur(12px);
+  transition: all 0.3s ease;
+}
+
+nav ul li {
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+nav ul li:hover {
+  color: #ff4655;
+}
+
+/* Buttons */
+a {
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+button {
+  cursor: pointer;
+}
+
+.bg-red-600,
+.bg-red-600\/20 {
+  transition: 0.3s ease;
+}
+
+.bg-red-600:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(255, 70, 85, 0.35);
+}
+
+/* Hero */
+section {
+  animation: fadeUp 0.8s ease;
+}
+
+img {
+  border-radius: 10px;
+}
+
+img:hover {
+  transform: scale(1.02);
+  transition: 0.4s;
+}
+
+/* Cards */
+.bg-zinc-900 {
+  transition: all 0.3s ease;
+}
+
+.bg-zinc-900:hover {
+  transform: translateY(-8px);
+  border-color: #ff4655;
+  box-shadow: 0 0 20px rgba(255, 70, 85, 0.25);
+}
+
+/* Stats */
+section div h3 {
+  transition: 0.3s;
+}
+
+section div:hover h3 {
+  color: #ffffff;
+}
+
+/* CTA Button */
+.inline-block {
+ border-radius: 6px;
+}
+/* Footer */
+footer {
+  border-top: 1px solid #27272a;
+}
+
+footer div {
+  transition: 0.3s;
+}
+
+footer div:hover {
+  color: #ff4655;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ff4655;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff3045;
+}
+
+/* Selection */
+::selection {
+  background: #ff4655;
+  color: white;
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.8rem;
+  }
+
+  h2 {
+    font-size: 2rem;
+  }
+
+  nav {
+    padding: 1rem;
+  }
+
+}
